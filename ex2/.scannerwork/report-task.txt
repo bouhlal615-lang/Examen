@@ -1,0 +1,6 @@
+projectKey=gestionDemandes
+serverUrl=http://localhost:9000
+serverVersion=26.10.0.133078
+dashboardUrl=http://localhost:9000/dashboard?id=gestionDemandes
+ceTaskId=ff1b3d9c-4627-4e86-a5ca-9328132c990a
+ceTaskUrl=http://localhost:9000/api/ce/task?id=ff1b3d9c-4627-4e86-a5ca-9328132c990a

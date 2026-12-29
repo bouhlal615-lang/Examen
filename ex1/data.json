@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "equipe1": "Maroc",
+    "equipe2": "Comores",
+    "date": "2025-01-13",
+    "heure": "21:00",
+    "stade": "Complexe Mohammed V",
+    "ville": "Casablanca"
+  },
+  {
+    "id": 2,
+    "equipe1": "Sénégal",
+    "equipe2": "Cameroun",
+    "date": "2025-01-14",
+    "heure": "18:00",
+    "stade": "Stade Moulay Abdellah",
+    "ville": "Rabat"
+  },
+  {
+    "id": 3,
+    "equipe1": "Égypte",
+    "equipe2": "Ghana",
+    "date": "2025-01-14",
+    "heure": "21:00",
+    "stade": "Grand Stade de Marrakech",
+    "ville": "Marrakech"
+  },
+  {
+    "id": 4,
+    "equipe1": "Algérie",
+    "equipe2": "Côte d'Ivoire",
+    "date": "2025-01-15",
+    "heure": "18:00",
+    "stade": "Grand Stade de Tanger",
+    "ville": "Tanger"
+  },
+  {
+    "id": 5,
+    "equipe1": "Tunisie",
+    "equipe2": "Nigeria",
+    "date": "2025-01-15",
+    "heure": "21:00",
+    "stade": "Grand Stade d'Agadir",
+    "ville": "Agadir"
+  },
+  {
+    "id": 6,
+    "equipe1": "Mali",
+    "equipe2": "Afrique du Sud",
+    "date": "2025-01-16",
+    "heure": "18:00",
+    "stade": "Complexe Sportif de Fès",
+    "ville": "Fès"
+  }
+]
