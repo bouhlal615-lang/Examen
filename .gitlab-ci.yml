@@ -1,0 +1,63 @@
+
+image: node:24
+
+stages:
+  - install
+  - test
+  - build
+  - quality
+
+variables:
+  npm_config_cache: "$CI_PROJECT_DIR/.npm"
+
+cache:
+  key:
+    files:
+      - package-lock.json
+  paths:
+    - .npm/
+
+install:
+  stage: install
+  script:
+    - npm ci
+  artifacts:
+    paths:
+      - node_modules/
+    expire_in: 1 hour
+
+test:
+  stage: test
+  script:
+    - npm ci
+    - npx vitest run --coverage
+  coverage: '/All files[^|]*\|[^|]*\s+([\d.]+)/'
+  artifacts:
+    when: always
+    paths:
+      - coverage/
+    expire_in: 1 week
+
+build:
+  stage: build
+  script:
+    - npm ci
+    - npm run build
+  artifacts:
+    paths:
+      - dist/
+    expire_in: 1 week
+
+sonarqube:
+  stage: quality
+  script:
+    - npx @sonar/scan
+  needs:
+    - job: test
+      artifacts: true
+  variables:
+    SONAR_HOST_URL: "$SONAR_HOST_URL"
+    SONAR_TOKEN: "$SONAR_TOKEN"
+  allow_failure: false
+  rules:
+    - if: '$CI_COMMIT_BRANCH'
